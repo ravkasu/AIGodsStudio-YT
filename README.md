@@ -1,1 +1,20 @@
-# AIGodStudio-YT
+# AIGodsStudio website
+
+Episode-by-episode site for the AIGodsStudio YouTube channel. Each episode has its Shorts and a Full video,
+plus the story in English, Telugu and Hindi, with Google Translate links for 24 more languages.
+Plain HTML/CSS/JS, no build step. Works on GitHub Pages.
+
+## Pages
+- `#episodes`: all episodes
+- `#ep-01`: episode 1, Shorts tab
+- `#ep-01-full`: episode 1, Full video tab
+
+## Add or update an episode
+Everything lives in `episodes.js`:
+- `shorts`: one entry per Short. Set `youtubeId` (after youtube.com/shorts/) or `src` (a file in `media/`).
+- `full`: the long video. Set `youtubeId` or `src`. Leave both empty to show "Coming soon".
+- `story.en`, `story.te`, `story.hi`: the story as paragraphs.
+- `mantras`: Sanskrit lines with their meaning.
+
+## Run locally
+Open `index.html`, or run `python3 -m http.server` in this folder.

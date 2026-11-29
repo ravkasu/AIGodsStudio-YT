@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AIGodsStudio</title>
+  <meta name="description" content="Episodes of divine stories in cinematic AI art. Watch the Shorts and full videos, and read each story in English, Telugu, Hindi and more.">
+  <meta name="theme-color" content="#07050a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#episodes" aria-label="AIGodsStudio, all episodes">
+      <span class="brand-mark">ॐ</span><span>AIGods<b>Studio</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#episodes">Episodes</a>
+      <a class="btn btn-sm subscribe" href="#" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME: all episodes -->
+    <section id="home" class="view">
+      <div class="hero">
+        <div class="aura" aria-hidden="true"><span class="ring r1"></span><span class="ring r2"></span><span class="eye"></span></div>
+        <p class="eyebrow">Divine stories · Episode by episode</p>
+        <h1 class="hero-title">Living Paintings <span class="gold">of the Divine</span></h1>
+        <p class="hero-sub">Every episode tells one story from the Puranas and the epics, as vertical Shorts and a full video. Read along in English, Telugu, Hindi or any language.</p>
+      </div>
+
+      <div class="wrap">
+        <div class="list-head">
+          <h2>All Episodes</h2>
+          <p class="muted" id="epCount"></p>
+        </div>
+        <div class="episodes" id="episodeList"></div>
+      </div>
+    </section>
+
+    <!-- EPISODE -->
+    <section id="episode" class="view" hidden>
+      <div class="wrap">
+        <div class="ep-bar">
+          <a class="back" href="#episodes">← All episodes</a>
+          <div class="ep-steps">
+            <a class="step-btn" id="prevEp" aria-label="Previous episode">‹</a>
+            <span id="epPos"></span>
+            <a class="step-btn" id="nextEp" aria-label="Next episode">›</a>
+          </div>
+        </div>
+
+        <header class="ep-head">
+          <p class="eyebrow" id="epEyebrow"></p>
+          <h1 id="epTitle"></h1>
+          <p class="ep-native" id="epNative"></p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Video type">
+          <a class="tab" id="tabShorts" role="tab">Shorts <span class="count" id="shortsCount"></span></a>
+          <a class="tab" id="tabFull" role="tab">Full video</a>
+        </div>
+
+        <div class="ep-grid">
+          <div class="player-col">
+            <div class="player" id="player"></div>
+            <div class="short-list" id="shortList"></div>
+          </div>
+
+          <article class="story">
+            <div class="story-head">
+              <h2>The Story</h2>
+              <div class="langs" id="langs" role="group" aria-label="Story language">
+                <button class="lang" data-lang="en">English</button>
+                <button class="lang lang-te" data-lang="te">తెలుగు</button>
+                <button class="lang" data-lang="hi">हिन्दी</button>
+                <label class="more">
+                  <span class="sr">More languages</span>
+                  <select id="moreLang">
+                    <option value="">More languages…</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+            <div class="story-text" id="storyText"></div>
+            <p class="translate-note small muted" id="translateNote" hidden></p>
+
+            <h3 class="mantra-head">Sacred words in this episode</h3>
+            <ol class="mantras" id="mantras"></ol>
+          </article>
+        </div>
+
+        <div class="more-eps">
+          <h2>More episodes</h2>
+          <div class="episodes compact" id="moreEps"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> AIGodsStudio. Made with devotion and AI.</p>
+    <p class="contact">Watch on YouTube: <a class="yt-link" href="https://www.youtube.com/@VISTROch" target="_blank" rel="noopener">@VISTROch</a> · Contact: <a href="mailto:vistro.channel@gmail.com">vistro.channel@gmail.com</a></p>
+    <p class="muted small">Artistic interpretations created with respect for the traditions they honour.</p>
+  </footer>
+
+  <script src="episodes.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
