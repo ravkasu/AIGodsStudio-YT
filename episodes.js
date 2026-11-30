@@ -129,6 +129,6 @@ window.AIGODS_EPISODES = [
 
 /* Channel links. Replace with your real URLs. */
 window.AIGODS_LINKS = {
-  youtube: "https://www.youtube.com/@VISTROch",
+  youtube: "https://www.youtube.com/channel/UCSAAj0Oa6yoD9D22X4idIQw",
   email: "vistro.channel@gmail.com"
 };
