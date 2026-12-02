@@ -1,26 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="te">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>AIGodsStudio</title>
-  <meta name="description" content="Episodes of divine stories in cinematic AI art. Watch the Shorts and full videos, and read each story in English, Telugu, Hindi and more.">
+  <meta name="description" content="భగవద్గీత మరియు దేవతల కథలు, తెలుగు కథనంతో. Bhagavad Gita and divine stories in cinematic AI art, with Telugu narration and translations in every language.">
   <meta name="theme-color" content="#07050a">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@400;500;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <canvas id="embers" aria-hidden="true"></canvas>
 
   <header class="nav" id="nav">
-    <a class="brand" href="#episodes" aria-label="AIGodsStudio, all episodes">
+    <a class="brand" href="#episodes" aria-label="AIGodsStudio">
       <span class="brand-mark">ॐ</span><span>AIGods<b>Studio</b></span>
     </a>
     <nav class="nav-links">
-      <a href="#episodes">Episodes</a>
-      <a class="btn btn-sm subscribe" href="#" target="_blank" rel="noopener">Subscribe</a>
+      <label class="site-lang">
+        <span class="sr">Language</span>
+        <select id="siteLang" aria-label="Language">
+          <option value="te">తెలుగు</option>
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </label>
+      <a class="btn btn-sm subscribe" href="#" target="_blank" rel="noopener" data-i18n="subscribe">Subscribe</a>
     </nav>
   </header>
 
@@ -29,25 +36,20 @@
     <section id="home" class="view">
       <div class="hero">
         <div class="aura" aria-hidden="true"><span class="ring r1"></span><span class="ring r2"></span><span class="eye"></span></div>
-        <p class="eyebrow">Divine stories · Episode by episode</p>
+        <p class="eyebrow" data-i18n="eyebrow">Divine stories · Episode by episode</p>
         <h1 class="hero-title">Living Paintings <span class="gold">of the Divine</span></h1>
-        <p class="hero-sub">Every episode tells one story from the Puranas and the epics, as vertical Shorts and a full video. Read along in English, Telugu, Hindi or any language.</p>
+        <p class="hero-te" data-i18n="heroLine">దివ్య కథలు, తెలుగులో</p>
+        <p class="hero-sub" data-i18n="heroSub">Every episode tells one story from the Gita, the Puranas and the epics.</p>
       </div>
 
-      <div class="wrap">
-        <div class="list-head">
-          <h2>All Episodes</h2>
-          <p class="muted" id="epCount"></p>
-        </div>
-        <div class="episodes" id="episodeList"></div>
-      </div>
+      <div class="wrap" id="seriesList"></div>
     </section>
 
     <!-- EPISODE -->
     <section id="episode" class="view" hidden>
       <div class="wrap">
         <div class="ep-bar">
-          <a class="back" href="#episodes">← All episodes</a>
+          <a class="back" href="#episodes" data-i18n="back">← All episodes</a>
           <div class="ep-steps">
             <a class="step-btn" id="prevEp" aria-label="Previous episode">‹</a>
             <span id="epPos"></span>
@@ -62,8 +64,8 @@
         </header>
 
         <div class="tabs" role="tablist" aria-label="Video type">
-          <a class="tab" id="tabShorts" role="tab">Shorts <span class="count" id="shortsCount"></span></a>
-          <a class="tab" id="tabFull" role="tab">Full video</a>
+          <a class="tab" id="tabShorts" role="tab"><span data-i18n="shorts">Shorts</span> <span class="count" id="shortsCount"></span></a>
+          <a class="tab" id="tabFull" role="tab" data-i18n="full">Full video</a>
         </div>
 
         <div class="ep-grid">
@@ -74,15 +76,15 @@
 
           <article class="story">
             <div class="story-head">
-              <h2>The Story</h2>
+              <h2 data-i18n="story">The Story</h2>
               <div class="langs" id="langs" role="group" aria-label="Story language">
-                <button class="lang" data-lang="en">English</button>
                 <button class="lang lang-te" data-lang="te">తెలుగు</button>
+                <button class="lang" data-lang="en">English</button>
                 <button class="lang" data-lang="hi">हिन्दी</button>
                 <label class="more">
                   <span class="sr">More languages</span>
                   <select id="moreLang">
-                    <option value="">More languages…</option>
+                    <option value="" data-i18n="moreLangs">More languages…</option>
                   </select>
                 </label>
               </div>
@@ -90,13 +92,13 @@
             <div class="story-text" id="storyText"></div>
             <p class="translate-note small muted" id="translateNote" hidden></p>
 
-            <h3 class="mantra-head">Sacred words in this episode</h3>
+            <h3 class="mantra-head" data-i18n="mantras">Sacred words in this episode</h3>
             <ol class="mantras" id="mantras"></ol>
           </article>
         </div>
 
         <div class="more-eps">
-          <h2>More episodes</h2>
+          <h2 data-i18n="moreEps">More episodes</h2>
           <div class="episodes compact" id="moreEps"></div>
         </div>
       </div>
@@ -104,9 +106,9 @@
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> AIGodsStudio. Made with devotion and AI.</p>
-    <p class="contact">Watch on YouTube: <a class="yt-link" href="https://www.youtube.com/channel/UCSAAj0Oa6yoD9D22X4idIQw" target="_blank" rel="noopener">@VISTROch</a> · Contact: <a href="mailto:vistro.channel@gmail.com">vistro.channel@gmail.com</a></p>
-    <p class="muted small">Artistic interpretations created with respect for the traditions they honour.</p>
+    <p>© <span id="year"></span> AIGodsStudio · VISTRO</p>
+    <p class="contact"><span data-i18n="watchOn">Watch on YouTube:</span> <a class="yt-link" href="https://www.youtube.com/channel/UCSAAj0Oa6yoD9D22X4idIQw" target="_blank" rel="noopener">@VISTROch</a> · <span data-i18n="contact">Contact:</span> <a href="mailto:vistro.channel@gmail.com">vistro.channel@gmail.com</a></p>
+    <p class="muted small" data-i18n="respect">Artistic interpretations created with respect for the traditions they honour.</p>
   </footer>
 
   <script src="episodes.js"></script>

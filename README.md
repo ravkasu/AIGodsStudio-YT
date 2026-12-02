@@ -5,9 +5,11 @@ plus the story in English, Telugu and Hindi, with Google Translate links for 24 
 Plain HTML/CSS/JS, no build step. Works on GitHub Pages.
 
 ## Pages
-- `#episodes`: all episodes
-- `#ep-01`: episode 1, Shorts tab
-- `#ep-01-full`: episode 1, Full video tab
+- `#episodes`: all episodes, grouped by series (Bhagavad Gita first)
+- `#gita-1`: Gita episode 1, Shorts tab
+- `#gita-1-full`: Gita episode 1, Full video tab
+
+Telugu is the default language. The language menu at the top switches the whole site between Telugu, English and Hindi.
 
 ## Add or update an episode
 Everything lives in `episodes.js`:
