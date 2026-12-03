@@ -1,0 +1,47 @@
+{
+  "voice": "voice_te.wav",
+  "voice_start": 0.4,
+  "tail": 1.2,
+  "shots": [
+    {
+      "src": "img/shot1.jpg",
+      "move": "pan_lr",
+      "te": "కുരుక్షేత్ర రణభూమి. ధర్మం కోసం రెండు మహా సైన్యాలు ఎదురెదురుగా నిలిచాయి.",
+      "en": "Kurukshetra. Two mighty armies stand face to face for dharma.",
+      "end": 7.0
+    },
+    {
+      "src": "img/shot2.jpg",
+      "move": "push",
+      "te": "శ్రీకృష్ణుడు సారథిగా, అర్జునుడి రథాన్ని రెండు సైన్యాల మధ్యకు నడిపించాడు.",
+      "en": "With Krishna as his charioteer, Arjuna rides to the middle of the field.",
+      "end": 13.0
+    },
+    {
+      "src": "img/shot3.jpg",
+      "move": "pan_rl",
+      "te": "ఎదురుగా తాత భీష్ముడు, గురువు ద్రోణుడు. అర్జునుడి చేతిలో గాండీవం ಜಾರిపోయింది.",
+      "en": "Facing him: grandsire Bhishma and his guru Drona. The Gandiva slips from Arjuna's hand.",
+      "end": 19.0
+    },
+    {
+      "src": "img/shot4.jpg",
+      "move": "crane_up",
+      "te": "అప్పుడు కృష్ణుడు చిరునవ్వుతో అన్నాడు: పార్థా, కర్మ చేయడమే నీ ధర్మం, ఫలితం మీద కాదు.",
+      "en": "Krishna smiles: Partha, your duty is to act, never to cling to the fruits.",
+      "end": 25.0
+    },
+    {
+      "src": "img/shot5.jpg",
+      "move": "tilt_down",
+      "te": "తన విశ్వరూపాన్ని చూపించాడు. సమస్త విశ్వం ఆయనలోనే ఉంది.",
+      "en": "He reveals his cosmic form. The whole universe lives within him.",
+      "end": 31.0
+    },
+    {
+      "src": "img/shot6.jpg",
+      "move": "pull",
+      "te": "అర్జునుడు లేచి గాండీవం ఎత్తాడు. ధర్మం గెలిచింది. జై శ్రీకృష్ణ!"
+    }
+  ]
+}

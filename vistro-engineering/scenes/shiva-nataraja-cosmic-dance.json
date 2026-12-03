@@ -1,0 +1,288 @@
+{
+  "id": "shiva-nataraja-cosmic-dance",
+  "god": "Shiva",
+  "title": "When Shiva Dances, The Universe Is Reborn",
+  "concept": "Shiva as Nataraja, formed from stardust that swirls together out of a galaxy. When the form is complete a ring of cosmic fire ignites around him, and every beat of his damaru sends a shockwave across space.",
+  "duration": 18,
+  "fps": 30,
+  "seed": 9,
+  "layers": [
+    {
+      "type": "gradient",
+      "top": "#040208",
+      "bottom": "#070205",
+      "glow": {
+        "at": [
+          0.5,
+          0.56
+        ],
+        "color": "#2a0c18",
+        "radius": 0.7,
+        "strength": 1.0
+      }
+    },
+    {
+      "type": "stars",
+      "count": 700,
+      "below": 1.0,
+      "color": "#e6dcff"
+    },
+    {
+      "type": "vortex",
+      "at": [
+        0.5,
+        0.56
+      ],
+      "radius": 0.75,
+      "arms": 2,
+      "twist": 5.5,
+      "color": "#4a1c7a",
+      "color2": "#ff7a30",
+      "spin": 1,
+      "opacity": 0.85
+    },
+    {
+      "type": "smoke",
+      "color": "#2a0a30",
+      "color2": "#401008",
+      "band": [
+        0.1,
+        0.95,
+        0.2
+      ],
+      "flow": [
+        1,
+        -1
+      ],
+      "scale": 0.7,
+      "threshold": 0.45,
+      "opacity": 0.8,
+      "seed": 2
+    },
+    {
+      "type": "rays",
+      "at": [
+        0.5,
+        0.56
+      ],
+      "color": "#ff9a40",
+      "length": 0.5,
+      "count": 8,
+      "opacity": 0.35,
+      "fade_in": [
+        3.0,
+        4.5
+      ]
+    },
+    {
+      "type": "firering",
+      "group": "front",
+      "at": [
+        0.5,
+        0.58
+      ],
+      "radius": 0.41,
+      "thickness": 0.006,
+      "flame": 0.09,
+      "tongues": 40,
+      "loops": 6,
+      "intensity": 1.0,
+      "fade_in": [
+        2.8,
+        4.2
+      ]
+    },
+    {
+      "type": "figure",
+      "group": "front",
+      "svg": "art/nataraja.svg",
+      "x": 0.5,
+      "y": 0.88,
+      "height": 0.62,
+      "count": 90000,
+      "edge_boost": 2.0,
+      "color": "#ff8a30",
+      "edge_color": "#fff2c8",
+      "fill": "#a04010",
+      "fill_opacity": 0.9,
+      "from": [
+        0.5,
+        0.56
+      ],
+      "assemble": [
+        0.2,
+        3.4
+      ],
+      "brightness": 0.8,
+      "glow": 1.6
+    },
+    {
+      "type": "shockwave",
+      "group": "front",
+      "at": [
+        0.5,
+        0.56
+      ],
+      "times": [
+        3.5
+      ],
+      "speed": 0.9,
+      "life": 1.6,
+      "width": 0.018,
+      "color": "#ffd08a",
+      "opacity": 1.4
+    },
+    {
+      "type": "shockwave",
+      "group": "front",
+      "at": [
+        0.312,
+        0.498
+      ],
+      "times": [
+        5.5,
+        7.5,
+        9.5,
+        11.5,
+        13.5,
+        15.5
+      ],
+      "speed": 0.55,
+      "life": 1.5,
+      "width": 0.012,
+      "color": "#b0a0ff",
+      "opacity": 1.0
+    },
+    {
+      "type": "flare",
+      "group": "front",
+      "at": [
+        0.312,
+        0.498
+      ],
+      "color": "#c8b8ff",
+      "size": 0.008,
+      "streak": 0.05,
+      "events": {
+        "times": [
+          5.5,
+          7.5,
+          9.5,
+          11.5,
+          13.5,
+          15.5
+        ],
+        "decay": 0.35,
+        "base": 0.3,
+        "gain": 2.5,
+        "flicker": false
+      },
+      "fade_in": [
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "type": "flare",
+      "group": "front",
+      "at": [
+        0.691,
+        0.384
+      ],
+      "color": "#ffb060",
+      "size": 0.016,
+      "streak": 0.05,
+      "pulse": {
+        "loops": 9,
+        "amount": 0.3
+      },
+      "fade_in": [
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "type": "flare",
+      "group": "front",
+      "at": [
+        0.5,
+        0.424
+      ],
+      "color": "#ffe8c0",
+      "size": 0.009,
+      "streak": 0.09,
+      "pulse": {
+        "loops": 3,
+        "amount": 0.5
+      },
+      "fade_in": [
+        3.2,
+        4.2
+      ]
+    },
+    {
+      "type": "particles",
+      "group": "front",
+      "count": 260,
+      "rise": -1,
+      "size": 3,
+      "color": "#ff9a40",
+      "brightness": 1.2,
+      "sway": 0.03,
+      "seed": 4,
+      "fade_in": [
+        3.0,
+        5.0
+      ]
+    }
+  ],
+  "flash": {
+    "times": [
+      3.5
+    ],
+    "decay": 0.4,
+    "amount": 0.5,
+    "color": "#ffc080"
+  },
+  "camera": {
+    "breathe": 0.03,
+    "focus_y": 0.55
+  },
+  "grade": {
+    "exposure": 1.0,
+    "knee": 0.75,
+    "vignette": 0.5,
+    "grain": 0.016
+  },
+  "text": [
+    {
+      "text": "When Shiva dances...",
+      "start": 0.4,
+      "end": 4.6,
+      "y": 0.07,
+      "size": 0.075
+    },
+    {
+      "text": "...worlds are born\nand destroyed.",
+      "start": 5.2,
+      "end": 10.5,
+      "y": 0.07,
+      "size": 0.075
+    }
+  ],
+  "music": {
+    "source": "score",
+    "key": "D",
+    "mood": "epic",
+    "hits": [
+      0.0,
+      3.5,
+      5.5,
+      7.5,
+      9.5,
+      11.5,
+      13.5,
+      15.5
+    ]
+  }
+}

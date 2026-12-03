@@ -1,0 +1,37 @@
+{
+  "channels": [
+    {
+      "id": "channel_en_voiceover",
+      "name": "Divine Stories (English)",
+      "language": "en",
+      "voice": "en-IN-PrabhatNeural",
+      "font": "fonts/Cinzel.ttf",
+      "mode": "voiceover",
+      "palette": [[40, 10, 60], [200, 90, 20], [255, 200, 80]],
+      "topics": ["Lord Shiva", "Lord Krishna", "Lord Hanuman", "Goddess Durga", "Lord Ganesha", "Lord Vishnu"],
+      "schedule": {"shorts_per_day": 2, "long_per_day": 1, "publish_times": ["07:00", "18:00"]}
+    },
+    {
+      "id": "channel_te_voiceover",
+      "name": "Bhakti Kathalu (Telugu)",
+      "language": "te",
+      "voice": "te-IN-MohanNeural",
+      "font": "studio/fonts/NotoSansTelugu-Bold.ttf",
+      "mode": "voiceover",
+      "palette": [[90, 10, 20], [220, 110, 20], [255, 215, 120]],
+      "topics": ["శ్రీ వేంకటేశ్వర స్వామి", "శివుడు", "శ్రీ కృష్ణుడు", "హనుమంతుడు", "దుర్గా దేవి", "వినాయకుడు"],
+      "schedule": {"shorts_per_day": 2, "long_per_day": 1, "publish_times": ["06:30", "19:00"]}
+    },
+    {
+      "id": "channel_music_trending",
+      "name": "Divine Instrumentals",
+      "language": "en",
+      "voice": null,
+      "font": "fonts/Cinzel.ttf",
+      "mode": "music",
+      "palette": [[10, 20, 60], [60, 20, 120], [120, 220, 255]],
+      "topics": ["Flute meditation", "Om chanting drone", "Temple bells ambience", "Sitar devotional", "Veena raga"],
+      "schedule": {"shorts_per_day": 2, "long_per_day": 1, "publish_times": ["08:00", "21:00"]}
+    }
+  ]
+}

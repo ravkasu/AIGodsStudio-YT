@@ -1,0 +1,67 @@
+{
+  "_comment": "AIGodsStudio 3-channel pipeline config. Secrets are NOT stored here: the FreeLLMAPI key is read from shared/config/settings.json.",
+  "timezone": "Asia/Kolkata",
+  "llm": {
+    "url": "http://127.0.0.1:31415/v1/chat/completions",
+    "model": "auto",
+    "timeout_seconds": 90,
+    "settings_key_path": ""
+  },
+  "video": {
+    "fps": 30,
+    "short_size": [2160, 3840],
+    "long_size": [3840, 2160],
+    "encoder": "auto",
+    "x264_preset": "medium",
+    "crf": 18,
+    "videotoolbox_bitrate": "45M",
+    "audio_bitrate": "320k"
+  },
+  "channels": {
+    "channel_en_voiceover": {
+      "display_name": "AIGods English Devotional",
+      "type": "voiceover",
+      "language": "en",
+      "voice": "en-IN-PrabhatNeural",
+      "voice_rate": "-5%",
+      "music_volume": 0.16,
+      "youtube_category_id": "22",
+      "expected_youtube_channel_id": "",
+      "short_target_seconds": 50,
+      "long_target_seconds": 420,
+      "short_slots_ist": ["06:30", "11:30", "17:30", "21:00"],
+      "long_slots_ist": ["19:00", "20:00"],
+      "default_tags": ["hindu devotional", "bhakti", "spiritual", "sanatana dharma", "god stories"],
+      "accent_color": [255, 196, 80]
+    },
+    "channel_te_voiceover": {
+      "display_name": "AIGods Telugu Bhakti",
+      "type": "voiceover",
+      "language": "te",
+      "voice": "te-IN-MohanNeural",
+      "voice_rate": "-5%",
+      "music_volume": 0.16,
+      "youtube_category_id": "22",
+      "expected_youtube_channel_id": "",
+      "short_target_seconds": 50,
+      "long_target_seconds": 420,
+      "short_slots_ist": ["06:00", "12:00", "18:00", "20:30"],
+      "long_slots_ist": ["19:30", "21:00"],
+      "default_tags": ["telugu bhakti", "telugu devotional", "bhakti", "తెలుగు భక్తి", "devotional telugu"],
+      "accent_color": [255, 170, 60]
+    },
+    "channel_music_trending": {
+      "display_name": "AIGods Devotional Music",
+      "type": "music",
+      "language": "en",
+      "youtube_category_id": "10",
+      "expected_youtube_channel_id": "",
+      "short_target_seconds": 45,
+      "long_target_seconds": 900,
+      "short_slots_ist": ["07:00", "13:00", "18:30", "22:00"],
+      "long_slots_ist": ["05:30", "20:30"],
+      "default_tags": ["devotional music", "instrumental", "meditation music", "flute", "bhakti music"],
+      "accent_color": [120, 200, 255]
+    }
+  }
+}

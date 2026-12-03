@@ -1,0 +1,186 @@
+{
+  "id": "01-shiva-neelkanth",
+  "god": "Shiva",
+  "title": "He Drank the Poison to Save the World",
+  "duration": 10,
+  "fps": 30,
+  "seed": 21,
+  "art": {
+    "image": "input/01-shiva-neelkanth.png",
+    "fit": "cover"
+  },
+  "layers": [
+    {
+      "type": "flare",
+      "group": "front",
+      "at": [
+        0.526,
+        0.33
+      ],
+      "color": "#50c0ff",
+      "size": 0.028,
+      "streak": 0.035,
+      "pulse": {
+        "loops": 3,
+        "amount": 0.5
+      },
+      "opacity": 0.45
+    },
+    {
+      "type": "flare",
+      "group": "front",
+      "at": [
+        0.41,
+        0.296
+      ],
+      "color": "#b070ff",
+      "size": 0.012,
+      "streak": 0.02,
+      "pulse": {
+        "loops": 5,
+        "amount": 0.4,
+        "offset": 0.25
+      },
+      "opacity": 0.5
+    },
+    {
+      "type": "smoke",
+      "group": "front",
+      "color": "#5a2a8a",
+      "color2": "#9040c0",
+      "band": [
+        0.42,
+        0.95,
+        0.12
+      ],
+      "flow": [
+        1,
+        -2
+      ],
+      "scale": 0.8,
+      "threshold": 0.58,
+      "opacity": 0.3,
+      "seed": 3
+    },
+    {
+      "type": "rays",
+      "group": "front",
+      "at": [
+        0.6,
+        0.17
+      ],
+      "color": "#ffd8a0",
+      "length": 0.6,
+      "count": 6,
+      "opacity": 0.1
+    },
+    {
+      "type": "particles",
+      "group": "front",
+      "count": 130,
+      "rise": -1,
+      "size": 2.6,
+      "color": "#ffd890",
+      "brightness": 1.0,
+      "sway": 0.025,
+      "seed": 4
+    },
+    {
+      "type": "particles",
+      "group": "front",
+      "count": 70,
+      "rise": -1,
+      "size": 2.2,
+      "color": "#c8a0ff",
+      "brightness": 0.9,
+      "sway": 0.03,
+      "band": [
+        0.45,
+        1.0
+      ],
+      "seed": 9
+    }
+  ],
+  "camera": {
+    "breathe": 0.0,
+    "push": 0.08,
+    "focus_y": 0.33
+  },
+  "grade": {
+    "exposure": 1.0,
+    "knee": 0.85,
+    "vignette": 0.35,
+    "grain": 0.008
+  },
+  "text": [
+    {
+      "text": "नीलकण्ठाय नमः",
+      "font": "fonts/TiroDevanagariSanskrit.ttf",
+      "weight": "Regular",
+      "start": 0.3,
+      "end": 3.3,
+      "y": 0.06,
+      "size": 0.085,
+      "color": "#ffe6a8",
+      "glow": "#ff9a30"
+    },
+    {
+      "text": "Salutations to the Blue-Throated One",
+      "start": 0.5,
+      "end": 3.3,
+      "y": 0.135,
+      "size": 0.04,
+      "color": "#ffffff",
+      "glow": "#000000"
+    },
+    {
+      "text": "विषं पीत्वा जगद्रक्षितम्",
+      "font": "fonts/TiroDevanagariSanskrit.ttf",
+      "weight": "Regular",
+      "start": 3.6,
+      "end": 6.6,
+      "y": 0.06,
+      "size": 0.085,
+      "color": "#ffe6a8",
+      "glow": "#ff9a30"
+    },
+    {
+      "text": "He drank the poison and saved the world",
+      "start": 3.8,
+      "end": 6.6,
+      "y": 0.135,
+      "size": 0.04,
+      "color": "#ffffff",
+      "glow": "#000000"
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "font": "fonts/TiroDevanagariSanskrit.ttf",
+      "weight": "Regular",
+      "start": 6.9,
+      "end": 9.9,
+      "y": 0.06,
+      "size": 0.095,
+      "color": "#ffe6a8",
+      "glow": "#ff9a30"
+    },
+    {
+      "text": "Har Har Mahadev",
+      "start": 7.1,
+      "end": 9.9,
+      "y": 0.14,
+      "size": 0.045,
+      "color": "#ffffff",
+      "glow": "#000000"
+    }
+  ],
+  "music": {
+    "source": "score",
+    "key": "C#",
+    "mood": "calm",
+    "hits": [
+      0.0,
+      6.9
+    ]
+  }
+}
