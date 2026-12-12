@@ -8,6 +8,7 @@ story.json:
  "shots": [{"src": "clips/shot1.mp4", "end": 6.2, "move": "none",
             "te": "...", "en": "..."}, ...]}
  - paths are relative to story.json
+ - optional top-level "caption_y" (default 0.60), "te_fill" [r,g,b], "en_scale"
  - "end" is when the shot ends on the timeline; the last shot runs to voice end + tail
  - "src" may be a video (used as is, cover-fit) or an image (animated with "move":
    push | pull | pan_lr | pan_rl | crane_up | tilt_down)
@@ -99,11 +100,12 @@ def wrap(text: str, font, maxw: int, dr, splitter: str = r"[.,:!]+\s*") -> list[
     return lines
 
 
-def caption_png(te: str, en: str, W: int, H: int, out: Path, y: float = 0.60):
+def caption_png(te: str, en: str, W: int, H: int, out: Path, y: float = 0.60,
+                te_fill=(255, 226, 150), en_scale: float = 1.0):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     dr = ImageDraw.Draw(im)
     ft = ImageFont.truetype(str(TE), int(0.058 * W))
-    fe = ImageFont.truetype(str(LATIN), int(0.034 * W))
+    fe = ImageFont.truetype(str(LATIN), int(0.034 * W * en_scale))
     try:
         fe.set_variation_by_name("Bold")
     except Exception:
@@ -111,7 +113,7 @@ def caption_png(te: str, en: str, W: int, H: int, out: Path, y: float = 0.60):
     top = int(y * H)
     for line in wrap(te, ft, int(0.88 * W), dr):
         w = dr.textlength(line, font=ft)
-        dr.text(((W - w) / 2, top), line, font=ft, fill=(255, 226, 150, 255),
+        dr.text(((W - w) / 2, top), line, font=ft, fill=(*te_fill, 255),
                 stroke_width=max(2, ft.size // 12), stroke_fill=(20, 8, 0, 235))
         top += int(ft.size * 1.55)
     top += int(ft.size * 0.15)
@@ -149,7 +151,9 @@ def build(story_path: Path, out: Path, size: str):
             still_frames(src, W, H, length, s.get("move", "push"), seg)
         starts.append((t, end))
         segs.append((seg, length))
-        caption_png(s.get("te", ""), s.get("en", ""), W, H, tmp / f"cap{i}.png", float(s.get("y", 0.60)))
+        caption_png(s.get("te", ""), s.get("en", ""), W, H, tmp / f"cap{i}.png",
+                    float(s.get("y", st.get("caption_y", 0.60))),
+                    tuple(st.get("te_fill", (255, 226, 150))), float(st.get("en_scale", 1.0)))
         t = end
         print("shot", i + 1, f"{starts[-1][0]:.2f}-{end:.2f}", flush=True)
 
@@ -182,7 +186,7 @@ def build(story_path: Path, out: Path, size: str):
     br = ["-b:v", "9M", "-maxrate", "10M", "-bufsize", "20M"] if size == "4k" else ["-b:v", "5M", "-maxrate", "6M", "-bufsize", "12M"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc),
                     "-map", "[vout]", "-map", "[aout]", "-c:v", "libx264", "-preset", "medium", *br,
-                    "-r", str(FPS), "-c:a", "aac", "-b:a", "256k", "-t", f"{total:.3f}",
+                    "-r", str(FPS), "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", f"{total:.3f}",
                     "-movflags", "+faststart", str(out)], check=True)
     return out
 
