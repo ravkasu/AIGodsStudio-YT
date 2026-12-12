@@ -1,0 +1,55 @@
+{
+ "voice": "voice_te.wav",
+ "voice_start": 0.4,
+ "tail": 1.2,
+ "caption_y": 0.69,
+ "te_fill": [
+  255,
+  255,
+  255
+ ],
+ "en_scale": 0.85,
+ "shots": [
+  {
+   "src": "img/shot1.jpg",
+   "move": "push",
+   "te": "హిరణ్యకశిపుడు తనే దేవుడని ప్రకటించాడు",
+   "en": "Hiranyakashipu declared himself God.",
+   "end": 6.0
+  },
+  {
+   "src": "img/shot2.jpg",
+   "move": "crane_up",
+   "te": "కానీ చిన్ని ప్రహ్లాదుడు విష్ణువునే నమ్మాడు",
+   "en": "But little Prahlada believed only in Vishnu.",
+   "end": 12.0
+  },
+  {
+   "src": "img/shot3.jpg",
+   "move": "pull",
+   "te": "ఏ శిక్షా ఆ భక్తుణ్ని తాకలేదు",
+   "en": "No punishment could touch his faith.",
+   "end": 18.0
+  },
+  {
+   "src": "img/shot4.jpg",
+   "move": "pan_lr",
+   "te": "\"నీ విష్ణువు ఎక్కడ?\" అని గర్జించాడు",
+   "en": "\"Where is your Vishnu?\" the king roared, striking the pillar.",
+   "end": 24.0
+  },
+  {
+   "src": "img/shot5.jpg",
+   "move": "push",
+   "te": "స్తంభం నుంచి నరసింహుడు ఆవిర్భవించాడు",
+   "en": "Narasimha burst forth from the pillar!",
+   "end": 30.0
+  },
+  {
+   "src": "img/shot6.jpg",
+   "move": "face",
+   "te": "భక్తి గెలిచింది. జై నరసింహా!",
+   "en": "Faith prevails. Jai Narasimha!"
+  }
+ ]
+}

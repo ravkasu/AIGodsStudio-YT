@@ -1,0 +1,8 @@
+[
+ {"shot":1,"te":"హిరణ్యకశిపుడు తనే దేవుడని ప్రకటించాడు","en":"Hiranyakashipu declared himself God.","move":"push"},
+ {"shot":2,"te":"కానీ చిన్ని ప్రహ్లాదుడు విష్ణువునే నమ్మాడు","en":"But little Prahlada believed only in Vishnu.","move":"crane_up"},
+ {"shot":3,"te":"ఏ శిక్షా ఆ భక్తుణ్ని తాకలేదు","en":"No punishment could touch his faith.","move":"pull"},
+ {"shot":4,"te":"\"నీ విష్ణువు ఎక్కడ?\" అని గర్జించాడు","en":"\"Where is your Vishnu?\" the king roared, striking the pillar.","move":"pan_lr"},
+ {"shot":5,"te":"స్తంభం నుంచి నరసింహుడు ఆవిర్భవించాడు","en":"Narasimha burst forth from the pillar!","move":"push"},
+ {"shot":6,"te":"భక్తి గెలిచింది. జై నరసింహా!","en":"Faith prevails. Jai Narasimha!","move":"face"}
+]
