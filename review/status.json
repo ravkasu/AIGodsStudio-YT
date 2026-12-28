@@ -2,12 +2,22 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2026-12-28T07:28:45Z",
+ "updated_at": "2026-12-28T10:50:04Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 1,
   "approved": 0,
   "problem": 0
  },
- "note": "New versions of Hanuman and Krishna are being made in your earlier style. They will show here when ready.",
- "videos": []
+ "note": "The new Krishna Short is still being made. It will show here when ready.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "hanuman-sanjeevani-flow",
+   "title": "సంజీవని కోసం ద్రోణగిరిని ఎత్తిన హనుమంతుడు 🙏 | హనుమాన్ కథ",
+   "type": "short",
+   "duration": 28,
+   "status": "waiting",
+   "note": "New version in your earlier style, with a Telugu voice."
+  }
+ ]
 }
