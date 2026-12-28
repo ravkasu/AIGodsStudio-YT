@@ -14,7 +14,7 @@
       subscribe: "సబ్‌స్క్రైబ్", eyebrow: "దివ్య కథలు · ఎపిసోడ్ వారీగా", heroLine: "దివ్య కథలు, తెలుగులో",
       heroSub: "ప్రతి ఎపిసోడ్ గీత, పురాణాలు, ఇతిహాసాల నుండి ఒక కథ. షార్ట్స్ చూడండి, కథను ఏ భాషలోనైనా చదవండి.",
       back: "← అన్ని ఎపిసోడ్లు", shorts: "షార్ట్స్", full: "పూర్తి వీడియో", story: "కథ", moreLangs: "ఇతర భాషలు…",
-      mantras: "ఈ ఎపిసోడ్‌లోని శ్లోకాలు", moreEps: "మరిన్ని ఎపిసోడ్లు", watchOn: "YouTube లో చూడండి:", contact: "సంప్రదించండి:",
+      mantras: "ఈ ఎపిసోడ్‌లోని శ్లోకాలు", moreEps: "మరిన్ని ఎపిసోడ్లు", watchOn: "YouTube లో చూడండి:", otherChannels: "మా ఇతర ఛానెళ్లు:", contact: "సంప్రదించండి:",
       respect: "సంప్రదాయాలపై గౌరవంతో రూపొందించిన కళాత్మక చిత్రణలు.", episode: "ఎపిసోడ్", episodes: "ఎపిసోడ్లు", soon: "త్వరలో",
       makingShort: "ఈ షార్ట్ తయారవుతోంది.", makingFull: "పూర్తి వీడియో తయారవుతోంది.", subFirst: "అందరికంటే ముందు చూడటానికి సబ్‌స్క్రైబ్ చేయండి.",
       readIn: "ఈ కథను ఈ భాషలో చదవండి", openTr: "అనువాదం తెరవండి ↗", machine: "(Google యంత్ర అనువాదం)"
@@ -23,7 +23,7 @@
       subscribe: "Subscribe", eyebrow: "Divine stories · Episode by episode", heroLine: "Divine stories, told in Telugu",
       heroSub: "Every episode tells one story from the Gita, the Puranas and the epics. Watch the Shorts and read the story in any language.",
       back: "← All episodes", shorts: "Shorts", full: "Full video", story: "The Story", moreLangs: "More languages…",
-      mantras: "Sacred words in this episode", moreEps: "More episodes", watchOn: "Watch on YouTube:", contact: "Contact:",
+      mantras: "Sacred words in this episode", moreEps: "More episodes", watchOn: "Watch on YouTube:", otherChannels: "Our other channels:", contact: "Contact:",
       respect: "Artistic interpretations created with respect for the traditions they honour.", episode: "Episode", episodes: "episodes", soon: "Soon",
       makingShort: "This Short is being made.", makingFull: "The full video is being made.", subFirst: "Subscribe to see it first.",
       readIn: "Read this story in", openTr: "open the translation ↗", machine: "(machine translated by Google)"
@@ -32,7 +32,7 @@
       subscribe: "सब्सक्राइब", eyebrow: "दिव्य कथाएँ · एपिसोड दर एपिसोड", heroLine: "दिव्य कथाएँ, तेलुगु में",
       heroSub: "हर एपिसोड गीता, पुराणों और महाकाव्यों से एक कथा कहता है। शॉर्ट्स देखें और कथा किसी भी भाषा में पढ़ें।",
       back: "← सभी एपिसोड", shorts: "शॉर्ट्स", full: "पूरा वीडियो", story: "कथा", moreLangs: "अन्य भाषाएँ…",
-      mantras: "इस एपिसोड के श्लोक", moreEps: "और एपिसोड", watchOn: "YouTube पर देखें:", contact: "संपर्क:",
+      mantras: "इस एपिसोड के श्लोक", moreEps: "और एपिसोड", watchOn: "YouTube पर देखें:", otherChannels: "हमारे अन्य चैनल:", contact: "संपर्क:",
       respect: "परंपराओं के प्रति सम्मान के साथ बनाई गई कलात्मक प्रस्तुतियाँ।", episode: "एपिसोड", episodes: "एपिसोड", soon: "जल्द",
       makingShort: "यह शॉर्ट बन रहा है।", makingFull: "पूरा वीडियो बन रहा है।", subFirst: "सबसे पहले देखने के लिए सब्सक्राइब करें।",
       readIn: "यह कथा इस भाषा में पढ़ें", openTr: "अनुवाद खोलें ↗", machine: "(Google मशीन अनुवाद)"
