@@ -2,31 +2,12 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2026-12-28T05:57:47Z",
+ "updated_at": "2026-12-28T07:28:45Z",
  "counts": {
-  "waiting_review": 2,
+  "waiting_review": 0,
   "approved": 0,
   "problem": 0
  },
- "note": "",
- "videos": [
-  {
-   "n": 1,
-   "id": "20261204-channel_vistro-short01-a2de-v2",
-   "title": "Hanuman Lifts Dronagiri for Sanjeevani 🙏",
-   "type": "short",
-   "duration": 49,
-   "status": "waiting",
-   "note": ""
-  },
-  {
-   "n": 2,
-   "id": "20261203-te-short01-566d-v2",
-   "title": "గోవర్ధన గిరిని ఎత్తిన కృష్ణుడు 🦚 | కృష్ణ లీల (Telugu: Krishna lifts Govardhan)",
-   "type": "short",
-   "duration": 49,
-   "status": "waiting",
-   "note": ""
-  }
- ]
+ "note": "New versions of Hanuman and Krishna are being made in your earlier style. They will show here when ready.",
+ "videos": []
 }
