@@ -2,7 +2,7 @@
 (function () {
   var base = document.currentScript.src.replace(/badge\.js.*$/, '');
   fetch(base + 'status.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (s) {
-    var n = s.counts.waiting_review;
+    var n = s.counts.waiting_review + s.counts.problem;
     var a = document.createElement('a');
     a.href = base + 'index.html';
     a.textContent = n ? 'Review ' + n + ' new video' + (n === 1 ? '' : 's') : 'Review page';
