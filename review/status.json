@@ -2,12 +2,22 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2026-12-29T07:05:00Z",
+ "updated_at": "2026-12-29T07:46:57Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 1,
   "approved": 0,
   "problem": 0
  },
- "note": "The Hanuman Short is now public on YouTube. The new Krishna Short is next and will show here first.",
- "videos": []
+ "note": "",
+ "videos": [
+  {
+   "n": 1,
+   "id": "krishna-govardhan-flow",
+   "title": "గోవర్ధన గిరిని ఎత్తిన కృష్ణుడు 🦚 | కృష్ణ లీల",
+   "type": "short",
+   "duration": 23,
+   "status": "waiting",
+   "note": "New version in your earlier style, with a Telugu voice. Please check: the words say little finger, but the picture seems to show his pointing finger."
+  }
+ ]
 }
