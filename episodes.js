@@ -53,7 +53,7 @@ window.AIGODS_EPISODES = [
     title: { te: "అర్జున విషాదం", en: "Arjuna's Grief", hi: "अर्जुन विषाद" },
     tagline: { te: "తన వాళ్లను చూసి అర్జునుడు విల్లు కింద పెట్టాడు.", en: "Seeing his own family, Arjuna lays down his bow." },
     poster: "media/gita-2.jpg",
-    shorts: [{ title: "Bhagavad Gita Ep 2: Arjuna's Grief", youtubeId: "", src: "", poster: "media/gita-2.jpg" }],
+    shorts: [{ title: "Bhagavad Gita Ep 2: Arjuna's Grief", youtubeId: "wR1EL3Mq4Fk", src: "", poster: "media/gita-2.jpg" }],
     full: { title: "Arjuna Vishada Yoga (Chapter 1)", youtubeId: "", src: "" },
     mantras: [
       { text: "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः", sub: "On the field of dharma, at Kurukshetra, gathered to fight (1.1)" },
@@ -184,7 +184,7 @@ window.AIGODS_EPISODES = [
     title: { te: "ప్రథమ పూజ్యుడు గణపతి", en: "Ganesha: The First to Be Worshipped", hi: "प्रथम पूज्य गणेश" },
     tagline: { te: "ప్రతి శుభారంభం గణపతితోనే ఎందుకు?", en: "Why every new beginning starts with Ganesha." },
     poster: "media/02-ganesha-lotus.jpg",
-    shorts: [{ title: "Ganesha on the Golden Lotus", src: "media/02-ganesha-lotus.mp4", poster: "media/02-ganesha-lotus.jpg", youtubeId: "" }],
+    shorts: [{ title: "Ganesha on the Golden Lotus", src: "media/02-ganesha-lotus.mp4", poster: "media/02-ganesha-lotus.jpg", youtubeId: "ZYQlPa4mWAk" }],
     full: { title: "The Race Around the Universe", src: "", youtubeId: "" },
     mantras: [
       { text: "ॐ गं गणपतये नमः", sub: "Om Gam Ganapataye Namah" },
@@ -211,11 +211,45 @@ window.AIGODS_EPISODES = [
         "उनकी बुद्धि और भक्ति से प्रसन्न होकर शिव ने वरदान दिया: आज से हर पूजा, हर यात्रा और हर नई शुरुआत गणेश की पूजा से होगी। इसीलिए हम उन्हें विघ्नहर्ता कहते हैं।"
       ]
     }
+  },
+  {
+    id: "hanuman-1", series: "divine", num: 3, hue: 18, deity: "Hanuman",
+    title: { te: "సంజీవని తెచ్చిన హనుమంతుడు", en: "Hanuman and the Sanjeevani Mountain", hi: "संजीवनी लाए हनुमान" },
+    tagline: { te: "లక్ష్మణుడి ప్రాణం కోసం పర్వతాన్నే ఎత్తాడు.", en: "He lifted a whole mountain to save Lakshmana." },
+    poster: "media/hanuman-1.jpg",
+    shorts: [{ title: "సంజీవని కోసం ద్రోణగిరిని ఎత్తిన హనుమంతుడు", youtubeId: "8tmKF4KPZYU", src: "", poster: "media/hanuman-1.jpg" }],
+    full: { title: "Hanuman and the Sanjeevani Mountain", src: "", youtubeId: "" },
+    mantras: [
+      { text: "ॐ श्री हनुमते नमः", sub: "Salutations to Lord Hanuman" },
+      { text: "लाय सजीवन लखन जियाये", sub: "You brought the Sanjeevani and revived Lakshmana (Hanuman Chalisa)" },
+      { text: "जय श्री राम", sub: "Victory to Lord Rama" }
+    ],
+    story: {
+      te: [
+        "రామాయణ యుద్ధంలో లక్ష్మణుడు మూర్ఛపోయాడు. తమ్ముడిని ఒడిలోకి తీసుకుని శ్రీరాముడు కన్నీరు పెట్టుకున్నాడు.",
+        "లక్ష్మణుడిని బ్రతికించగలిగేది హిమాలయాల్లో దొరికే సంజీవని మూలిక ఒక్కటే. హనుమంతుడు వెంటనే ఆకాశంలోకి ఎగిరి హిమాలయాలకు వెళ్ళాడు.",
+        "ద్రోణగిరిపై ఎన్నో మూలికలు ఉన్నాయి. వాటిలో సంజీవని ఏదో గుర్తించలేక, హనుమంతుడు ఆ పర్వతాన్నే ఎత్తుకుని తిరిగి ఎగిరాడు.",
+        "సంజీవనితో లక్ష్మణుడు కళ్ళు తెరిచాడు. వానర సైన్యం ఆనందంతో ఉప్పొంగింది. నిజమైన భక్తి ఉంటే అసాధ్యం కూడా సుసాధ్యమే. జై శ్రీరామ్!"
+      ],
+      en: [
+        "In the great war of the Ramayana, Lakshmana falls unconscious. Lord Rama holds his brother in his lap and weeps.",
+        "Only one thing can save him: the Sanjeevani herb, which grows in the Himalayas. Hanuman leaps into the sky and flies north at once.",
+        "Many herbs grow on Mount Dronagiri. Unable to tell which one is the Sanjeevani, Hanuman lifts the whole mountain and flies back with it.",
+        "With the Sanjeevani, Lakshmana opens his eyes and the Vanara army rejoices. With true devotion, even the impossible becomes possible. Jai Shri Ram!"
+      ],
+      hi: [
+        "रामायण के युद्ध में लक्ष्मण मूर्छित हो जाते हैं। श्रीराम अपने भाई को गोद में लेकर रो पड़ते हैं।",
+        "उन्हें केवल हिमालय में मिलने वाली संजीवनी बूटी ही बचा सकती है। हनुमान तुरंत आकाश में उड़कर हिमालय की ओर चल पड़ते हैं।",
+        "द्रोणगिरि पर्वत पर अनेक जड़ी-बूटियाँ हैं। संजीवनी कौन-सी है, यह पहचान न पाने पर हनुमान पूरा पर्वत ही उठाकर लौट आते हैं।",
+        "संजीवनी से लक्ष्मण आँखें खोलते हैं और वानर सेना खुशी से झूम उठती है। सच्ची भक्ति हो तो असंभव भी संभव हो जाता है। जय श्रीराम!"
+      ]
+    }
   }
 ];
 
-/* Channel links. */
+/* Channel links. `latest` is the episode shown first on the home page. */
 window.AIGODS_LINKS = {
+  latest: "hanuman-1",
   youtube: "https://www.youtube.com/channel/UCSAAj0Oa6yoD9D22X4idIQw",
   email: "vistro.channel@gmail.com"
 };

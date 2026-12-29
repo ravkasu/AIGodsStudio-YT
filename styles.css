@@ -205,6 +205,9 @@ main, .footer, .nav { position: relative; z-index: 1; }
 @media (max-width: 480px) {
   .ep-card { grid-template-columns: 96px 1fr; gap: 14px; }
   .nav-links a:not(.btn) { display: none; }
+  .brand { font-size: .95rem; gap: 7px; letter-spacing: .03em; }
+  .nav-links { gap: 8px; }
+  .nav-links .btn-sm { padding: 8px 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
