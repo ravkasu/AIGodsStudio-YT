@@ -2,12 +2,22 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2026-12-29T08:18:39Z",
+ "updated_at": "2026-12-29T08:28:48Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 1,
   "approved": 0,
   "problem": 0
  },
- "note": "The new Krishna Short is on YouTube and comes out on 29 December at 6:00 PM. The Ganga and Shiva Short is next and will show here first.",
- "videos": []
+ "note": "The Gajendra and Vishnu Short is next and will show here first.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "ganga-shiva",
+   "title": "గంగను జటాజూటంలో బంధించిన శివుడు 🔱 | గంగావతరణం",
+   "type": "short",
+   "duration": 27,
+   "status": "waiting",
+   "note": "Telugu voice. The Shiva scene is fully moving. The other scenes are pictures with added movement."
+  }
+ ]
 }
