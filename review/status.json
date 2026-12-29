@@ -2,22 +2,31 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2026-12-29T08:28:48Z",
+ "updated_at": "2026-12-29T10:41:20Z",
  "counts": {
   "waiting_review": 1,
-  "approved": 0,
+  "approved": 1,
   "problem": 0
  },
- "note": "The Gajendra and Vishnu Short is next and will show here first.",
+ "note": "You approved Ganga and Shiva. It is being uploaded.",
  "videos": [
   {
    "n": 1,
+   "id": "gajendra-vishnu",
+   "title": "గజేంద్రుని కాపాడిన శ్రీమహావిష్ణువు 🐘 | గజేంద్ర మోక్షం",
+   "type": "short",
+   "duration": 30,
+   "status": "waiting",
+   "note": "Telugu voice. The Vishnu on Garuda scene is fully moving. The other scenes are pictures with added movement."
+  },
+  {
+   "n": 2,
    "id": "ganga-shiva",
    "title": "గంగను జటాజూటంలో బంధించిన శివుడు 🔱 | గంగావతరణం",
    "type": "short",
    "duration": 27,
-   "status": "waiting",
-   "note": "Telugu voice. The Shiva scene is fully moving. The other scenes are pictures with added movement."
+   "status": "approved",
+   "note": "You approved this. It is being uploaded."
   }
  ]
 }
