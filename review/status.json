@@ -2,12 +2,40 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2027-01-01T05:18:30Z",
+ "updated_at": "2027-01-01T07:59:38Z",
  "counts": {
-  "waiting_review": 0,
+  "waiting_review": 3,
   "approved": 0,
   "problem": 0
  },
- "note": "Gajendra and Vishnu, and Ganga and Shiva, are public on YouTube since 1 January. New videos will show here first.",
- "videos": []
+ "note": "3 new Shorts: Markandeya and Shiva, Prahlada and Narasimha, and Rama Setu.",
+ "videos": [
+  {
+   "n": 1,
+   "id": "markandeya-shiva",
+   "title": "యముణ్ణి ఆపిన పరమశివుడు 🔱 | మార్కండేయుని కథ",
+   "type": "short",
+   "duration": 28,
+   "status": "waiting",
+   "note": "Telugu voice. Pictures with added movement."
+  },
+  {
+   "n": 2,
+   "id": "prahlada-narasimha",
+   "title": "స్తంభం నుండి వచ్చిన నరసింహస్వామి 🦁 | ప్రహ్లాదుని కథ",
+   "type": "short",
+   "duration": 29,
+   "status": "waiting",
+   "note": "Telugu voice. Pictures with added movement."
+  },
+  {
+   "n": 3,
+   "id": "rama-setu",
+   "title": "శ్రీరామునికి సాయం చేసిన చిన్న ఉడుత 🐿️ | రామసేతు",
+   "type": "short",
+   "duration": 27,
+   "status": "waiting",
+   "note": "Telugu voice. Pictures with added movement."
+  }
+ ]
 }
