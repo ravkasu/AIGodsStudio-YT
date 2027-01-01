@@ -17,7 +17,7 @@ Everything lives in `episodes.js`:
 - `full`: the long video. Set `youtubeId` or `src`. Leave both empty to show "Coming soon".
 - `story.en`, `story.te`, `story.hi`: the story as paragraphs.
 - `mantras`: Sanskrit lines with their meaning.
-- `AIGODS_LINKS.latest`: the id of the episode shown under "New video" at the top of the home page.
+- `AIGODS_LINKS.latest`: the ids of the episodes shown under "New videos" at the top of the home page.
 
 ## Run locally
 Open `index.html`, or run `python3 -m http.server` in this folder.
