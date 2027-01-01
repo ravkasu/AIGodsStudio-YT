@@ -2,31 +2,12 @@
  "channel": "Vistro",
  "site_url": "https://ravkasu.github.io/AIGodsStudio-YT/",
  "review_url": "https://ravkasu.github.io/AIGodsStudio-YT/review/",
- "updated_at": "2027-01-01T05:13:37Z",
+ "updated_at": "2027-01-01T05:18:30Z",
  "counts": {
   "waiting_review": 0,
-  "approved": 2,
+  "approved": 0,
   "problem": 0
  },
- "note": "You approved Gajendra and Vishnu, and Ganga and Shiva. They are not on YouTube yet. Nothing needs your review.",
- "videos": [
-  {
-   "n": 1,
-   "id": "gajendra-vishnu",
-   "title": "గజేంద్రుని కాపాడిన శ్రీమహావిష్ణువు 🐘 | గజేంద్ర మోక్షం",
-   "type": "short",
-   "duration": 30,
-   "status": "approved",
-   "note": "You approved this. Not on YouTube yet."
-  },
-  {
-   "n": 2,
-   "id": "ganga-shiva",
-   "title": "గంగను జటాజూటంలో బంధించిన శివుడు 🔱 | గంగావతరణం",
-   "type": "short",
-   "duration": 27,
-   "status": "approved",
-   "note": "You approved this. Not on YouTube yet."
-  }
- ]
+ "note": "Gajendra and Vishnu, and Ganga and Shiva, are public on YouTube since 1 January. New videos will show here first.",
+ "videos": []
 }
