@@ -244,12 +244,110 @@ window.AIGODS_EPISODES = [
         "संजीवनी से लक्ष्मण आँखें खोलते हैं और वानर सेना खुशी से झूम उठती है। सच्ची भक्ति हो तो असंभव भी संभव हो जाता है। जय श्रीराम!"
       ]
     }
+  },
+  {
+    id: "krishna-1", series: "divine", num: 4, hue: 205, deity: "Krishna",
+    title: { te: "గోవర్ధన గిరిధారి కృష్ణుడు", en: "Krishna Lifts Govardhan Hill", hi: "गोवर्धनधारी कृष्ण" },
+    tagline: { te: "చిటికెన వేలిపై కొండను ఎత్తి గోకులాన్ని కాపాడాడు.", en: "He held up a hill on his little finger to save Gokul." },
+    poster: "media/krishna-1.jpg",
+    shorts: [{ title: "గోవర్ధన గిరిని ఎత్తిన కృష్ణుడు", youtubeId: "BCsxrfPUiXA", src: "", poster: "media/krishna-1.jpg" }],
+    full: { title: "Krishna Lifts Govardhan Hill", src: "", youtubeId: "" },
+    mantras: [
+      { text: "ॐ नमो भगवते वासुदेवाय", sub: "Om, I bow to Lord Vasudeva" },
+      { text: "गोवर्धनधराय नमः", sub: "Salutations to the one who held up Govardhan" },
+      { text: "हरे कृष्ण", sub: "Hare Krishna" }
+    ],
+    story: {
+      te: [
+        "ఇంద్రుడు కోపంతో గోకులంపై కుండపోత వర్షం కురిపించాడు. గోపాలురు, గోవులు భయంతో వణికిపోయారు.",
+        "అప్పుడు చిన్ని కృష్ణుడు గోవర్ధన గిరిని తన చిటికెన వేలిపై ఎత్తాడు.",
+        "ఏడు రోజుల పాటు అందరూ ఆ కొండ కింద సురక్షితంగా ఉన్నారు.",
+        "ఇంద్రుడు తన తప్పు తెలుసుకుని కృష్ణుని శరణు వేడాడు. హరే కృష్ణ!"
+      ],
+      en: [
+        "In his anger, Indra pours heavy rain on Gokul. The cowherds and their cows tremble with fear.",
+        "Then little Krishna lifts Govardhan hill on his little finger.",
+        "For seven days, everyone stays safe under the hill.",
+        "Indra sees his mistake and takes refuge in Krishna. Hare Krishna!"
+      ],
+      hi: [
+        "क्रोध में इंद्र गोकुल पर मूसलाधार वर्षा करते हैं। ग्वाले और गायें भय से काँप उठते हैं।",
+        "तब नन्हे कृष्ण गोवर्धन पर्वत को अपनी छोटी उँगली पर उठा लेते हैं।",
+        "सात दिनों तक सब लोग उस पर्वत के नीचे सुरक्षित रहते हैं।",
+        "इंद्र अपनी भूल समझकर कृष्ण की शरण में आते हैं। हरे कृष्ण!"
+      ]
+    }
+  },
+  {
+    id: "gajendra-1", series: "divine", num: 5, hue: 265, deity: "Vishnu",
+    title: { te: "గజేంద్ర మోక్షం", en: "Gajendra and Lord Vishnu", hi: "गजेंद्र मोक्ष" },
+    tagline: { te: "మనస్ఫూర్తిగా పిలిస్తే దేవుడు తప్పక వస్తాడు.", en: "Call with all your heart, and God will surely come." },
+    poster: "media/gajendra-1.jpg",
+    shorts: [{ title: "గజేంద్రుని కాపాడిన శ్రీమహావిష్ణువు", youtubeId: "B0msR3KuO8M", src: "", poster: "media/gajendra-1.jpg" }],
+    full: { title: "Gajendra and Lord Vishnu", src: "", youtubeId: "" },
+    mantras: [
+      { text: "नारायणाखिलगुरो भगवन्नमस्ते", sub: "Narayana, teacher of all, Lord, I bow to you: Gajendra's call (Bhagavatam 8.3.32)" },
+      { text: "ॐ नमो नारायणाय", sub: "Om, I bow to Narayana" }
+    ],
+    story: {
+      te: [
+        "గజేంద్రుడు అనే ఏనుగుల రాజు, తన పరివారంతో సరస్సులో ఆడుకుంటున్నాడు. హఠాత్తుగా ఒక మొసలి అతని కాలిని గట్టిగా పట్టుకుంది.",
+        "పోరాడి అలసిపోయిన గజేంద్రుడు, ఒక తామర పువ్వు ఎత్తి శ్రీహరిని పిలిచాడు.",
+        "ఆ పిలుపు విని శ్రీమహావిష్ణువు గరుడునిపై వేగంగా వచ్చాడు. సుదర్శన చక్రంతో మొసలిని సంహరించి, గజేంద్రుని కాపాడాడు.",
+        "మనస్ఫూర్తిగా పిలిస్తే దేవుడు తప్పక వస్తాడు. ఓం నమో నారాయణాయ!"
+      ],
+      en: [
+        "Gajendra, king of the elephants, is playing in a lake with his family. Suddenly a crocodile grabs his leg and will not let go.",
+        "Worn out from the fight, Gajendra lifts a lotus and calls out to Srihari.",
+        "Lord Vishnu hears him and comes swiftly on Garuda. With the Sudarshana Chakra he ends the crocodile and saves Gajendra.",
+        "Call with all your heart, and God will surely come. Om Namo Narayanaya!"
+      ],
+      hi: [
+        "हाथियों के राजा गजेंद्र अपने परिवार के साथ सरोवर में खेल रहे हैं। अचानक एक मगरमच्छ उनका पैर कसकर पकड़ लेता है।",
+        "लड़ते-लड़ते थक चुके गजेंद्र एक कमल उठाकर श्रीहरि को पुकारते हैं।",
+        "वह पुकार सुनकर भगवान विष्णु गरुड़ पर सवार होकर तुरंत आते हैं। सुदर्शन चक्र से मगरमच्छ का संहार करके वे गजेंद्र को बचा लेते हैं।",
+        "सच्चे मन से पुकारो तो भगवान अवश्य आते हैं। ॐ नमो नारायणाय!"
+      ]
+    }
+  },
+  {
+    id: "ganga-1", series: "divine", num: 6, hue: 195, deity: "Shiva",
+    title: { te: "గంగావతరణం", en: "Ganga Comes Down to Earth", hi: "गंगावतरण" },
+    tagline: { te: "గంగమ్మ వేగాన్ని తన జటాజూటంలో ఆపిన శివుడు.", en: "Shiva holds the mighty Ganga in his matted hair." },
+    poster: "media/ganga-1.jpg",
+    shorts: [{ title: "గంగను జటాజూటంలో బంధించిన శివుడు", youtubeId: "6YULYDhuNW0", src: "", poster: "media/ganga-1.jpg" }],
+    full: { title: "Ganga Comes Down to Earth", src: "", youtubeId: "" },
+    mantras: [
+      { text: "गङ्गाधराय नमः", sub: "Salutations to the one who bears the Ganga" },
+      { text: "ॐ नमः शिवाय", sub: "Om Namah Shivaya" },
+      { text: "हर हर महादेव", sub: "Hara Hara Mahadeva" }
+    ],
+    story: {
+      te: [
+        "తన పూర్వీకుల మోక్షం కోసం భగీరథుడు ఎన్నో ఏళ్ళు కఠోర తపస్సు చేశాడు. గంగమ్మ భూమికి రావడానికి ఒప్పుకుంది.",
+        "కానీ ఆ వేగాన్ని భూమి తట్టుకోలేదు. అప్పుడు పరమశివుడు గంగను తన జటాజూటంలో బంధించాడు.",
+        "తర్వాత ఆమెను నెమ్మదిగా భూమిపైకి విడిచాడు.",
+        "గంగమ్మ భగీరథుని వెంట నడిచి, అతని పూర్వీకులకు మోక్షం ప్రసాదించింది. హర హర మహాదేవ!"
+      ],
+      en: [
+        "Bhagiratha prays for many years to free his ancestors. At last, Mother Ganga agrees to come down to earth.",
+        "But the earth cannot bear her force. So Lord Shiva catches Ganga in his matted hair.",
+        "Then he gently lets her flow down to the earth.",
+        "Ganga follows Bhagiratha and frees his ancestors. Hara Hara Mahadeva!"
+      ],
+      hi: [
+        "अपने पूर्वजों के मोक्ष के लिए भगीरथ वर्षों तक कठोर तपस्या करते हैं। माता गंगा पृथ्वी पर आने के लिए मान जाती हैं।",
+        "पर पृथ्वी उनका वेग सह नहीं सकती। तब भगवान शिव गंगा को अपनी जटाओं में बाँध लेते हैं।",
+        "फिर वे उन्हें धीरे-धीरे पृथ्वी पर छोड़ते हैं।",
+        "गंगा भगीरथ के पीछे-पीछे चलती हैं और उनके पूर्वजों को मोक्ष देती हैं। हर हर महादेव!"
+      ]
+    }
   }
 ];
 
-/* Channel links. `latest` is the episode shown first on the home page. */
+/* Channel links. `latest` lists the episodes shown first on the home page. */
 window.AIGODS_LINKS = {
-  latest: "hanuman-1",
+  latest: ["gajendra-1", "ganga-1"],
   youtube: "https://www.youtube.com/channel/UCSAAj0Oa6yoD9D22X4idIQw",
   email: "vistro.channel@gmail.com"
 };
